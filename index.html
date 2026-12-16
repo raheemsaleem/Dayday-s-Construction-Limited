@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>Dayday's Construction Limited | House Construction in Point Fortin, Trinidad</title>
+  <meta name="description" content="Dayday's Construction Limited offers complete house construction from foundation to finish in Point Fortin, Trinidad. Expert roofing, under ceiling, tiling, and painting services. Call +1 (868) 295-6807." />
+  <meta name="keywords" content="Dayday's Construction Limited, Construction Point Fortin, House Builders Trinidad, Roofing Trinidad, Tiling Point Fortin, Painting Contractors Trinidad, Under Ceiling Installation" />
+  <meta name="author" content="Dayday's Construction Limited" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Media SEO -->
+  <meta property="og:title" content="Dayday's Construction Limited - Foundation to Finish" />
+  <meta property="og:description" content="Reliable home building, roofing, under ceiling, tiling, and painting in Point Fortin, Trinidad." />
+  <meta property="og:type" content="website" />
+
+  <!-- Local Business Schema Markup for Google SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "name": "Dayday's Construction Limited",
+    "telephone": "+1-868-295-6807",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Point Fortin",
+      "addressCountry": "TT"
+    },
+    "areaServed": "Trinidad and Tobago",
+    "description": "Complete residential and commercial construction from foundation to finish including roofing, under ceiling, tiling, and painting."
+  }
+  </script>
+
+  <!-- Latest Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary-dark: #0f172a;
+      --accent-amber: #f59e0b;
+      --accent-hover: #d97706;
+      --light-bg: #f8fafc;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      color: #334155;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .navbar-brand {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: var(--primary-dark);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    }
+
+    .brand-highlight {
+      color: var(--accent-amber);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(rgba(15, 23, 42, 0.82), rgba(15, 23, 42, 0.88)),
+                  url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+      color: #ffffff;
+      padding: 100px 0 80px;
+    }
+
+    .btn-amber {
+      background-color: var(--accent-amber);
+      color: var(--primary-dark);
+      font-weight: 700;
+      border: none;
+      padding: 12px 28px;
+      transition: all 0.3s ease;
+    }
+
+    .btn-amber:hover {
+      background-color: var(--accent-hover);
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    /* Service Cards */
+    .service-card {
+      border: none;
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      background: #ffffff;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1);
+    }
+
+    .icon-box {
+      width: 60px;
+      height: 60px;
+      background-color: rgba(245, 158, 11, 0.15);
+      color: var(--accent-hover);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background-color: var(--accent-amber);
+      margin-top: 10px;
+    }
+
+    .section-title.text-center::after {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background-color: #25d366;
+      color: #fff;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      z-index: 1000;
+      text-decoration: none;
+      transition: transform 0.2s;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.08);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#home">
+        DAYDAY'S <span class="brand-highlight">CONSTRUCTION</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a href="tel:+18682956807" class="btn btn-amber btn-sm">
+              <i class="bi bi-telephone-fill me-1"></i> +1 (868) 295-6807
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <span class="badge bg-warning text-dark fw-semibold px-3 py-2 mb-3">
+            <i class="bi bi-geo-alt-fill me-1"></i> Serving Point Fortin & All of Trinidad
+          </span>
+          <h1 class="display-4 fw-extrabold mb-3">
+            Building Your Dream House <span class="brand-highlight">From Foundation to Finish</span>
+          </h1>
+          <p class="lead text-light opacity-75 mb-4">
+            Dayday's Construction Limited delivers reliable, top-quality residential construction—specializing in structural foundations, roofing, under ceiling installation, precision tiling, and interior/exterior painting.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#contact" class="btn btn-amber btn-lg">Get a Free Estimate</a>
+            <a href="tel:+18682956807" class="btn btn-outline-light btn-lg">
+              <i class="bi bi-telephone me-2"></i>Call +1 (868) 295-6807
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Services Section -->
+  <section id="services" class="py-5 bg-light">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold section-title text-center">Our Construction Services</h2>
+        <p class="text-muted mt-3">Complete end-to-end building solutions handled with skill and integrity.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Service 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card h-100 p-4 shadow-sm">
+            <div class="icon-box"><i class="bi bi-bricks"></i></div>
+            <h3 class="h5 fw-bold">Foundation to Finish</h3>
+            <p class="text-muted mb-0">Complete house construction from site preparation, concrete foundations, block work, and structural framing to final turnkey handover.</p>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card h-100 p-4 shadow-sm">
+            <div class="icon-box"><i class="bi bi-house-door"></i></div>
+            <h3 class="h5 fw-bold">Roofing Installation & Repairs</h3>
+            <p class="text-muted mb-0">Durable, weather-resistant roofing systems built to withstand Trinidad's tropical climate, including new roof framing, sheeting, and leak repairs.</p>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card h-100 p-4 shadow-sm">
+            <div class="icon-box"><i class="bi bi-layers"></i></div>
+            <h3 class="h5 fw-bold">Under Ceiling Work</h3>
+            <p class="text-muted mb-0">Clean, modern under-ceiling installations (PVC, gypsum, and wood finishes) that improve insulation and give your home a polished interior look.</p>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card h-100 p-4 shadow-sm">
+            <div class="icon-box"><i class="bi bi-grid-3x3"></i></div>
+            <h3 class="h5 fw-bold">Floor & Wall Tiling</h3>
+            <p class="text-muted mb-0">Precision ceramic, porcelain, and stone tile installation for living areas, kitchens, bathrooms, and outdoor porches with clean grouting.</p>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card h-100 p-4 shadow-sm">
+            <div class="icon-box"><i class="bi bi-brush"></i></div>
+            <h3 class="h5 fw-bold">Interior & Exterior Painting</h3>
+            <p class="text-muted mb-0">Smooth surface preparation, priming, and long-lasting interior and exterior painting that protects and refreshes your property.</p>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card service-card h-100 p-4 shadow-sm">
+            <div class="icon-box"><i class="bi bi-tools"></i></div>
+            <h3 class="h5 fw-bold">Home Renovations</h3>
+            <p class="text-muted mb-0">Room extensions, kitchen and bathroom remodeling, and general property upgrades tailored to your budget and timeline.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80" alt="Construction workers on site in Trinidad" class="img-fluid rounded-3 shadow" />
+        </div>
+        <div class="col-lg-6">
+          <h2 class="fw-bold section-title mb-4">Why Choose Dayday's Construction Limited?</h2>
+          <p class="text-muted">
+            Based in <strong>Point Fortin, Trinidad</strong>, Dayday's Construction Limited is committed to turning your building plans into solid, lasting structures. Whether you are starting from bare land or upgrading an existing home, we handle every phase under one roof.
+          </p>
+          <ul class="list-unstyled mt-4">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> <strong>One-Stop Solution:</strong> Foundation, roofing, ceiling, tiling, and painting.</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> <strong>Quality Materials & Craftsmanship:</strong> Built strong for Caribbean weather.</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> <strong>Transparent Pricing:</strong> Honest quotes with clear project milestones.</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> <strong>Local Expertise:</strong> Proudly serving Point Fortin and surrounding communities.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 bg-dark text-white">
+    <div class="container py-4">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <h2 class="fw-bold section-title text-white mb-4">Request a Free Quote</h2>
+          <p class="text-light opacity-75 mb-4">
+            Ready to start your construction or renovation project? Contact us today to discuss your plans and schedule a site visit.
+          </p>
+          
+          <div class="d-flex align-items-start mb-3">
+            <i class="bi bi-building text-warning fs-4 me-3"></i>
+            <div>
+              <h4 class="h6 fw-bold mb-1">Company</h4>
+              <p class="mb-0 text-light opacity-75">Dayday's Construction Limited</p>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-start mb-3">
+            <i class="bi bi-geo-alt-fill text-warning fs-4 me-3"></i>
+            <div>
+              <h4 class="h6 fw-bold mb-1">Location</h4>
+              <p class="mb-0 text-light opacity-75">Point Fortin, Trinidad & Tobago</p>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-start mb-4">
+            <i class="bi bi-telephone-fill text-warning fs-4 me-3"></i>
+            <div>
+              <h4 class="h6 fw-bold mb-1">Phone / WhatsApp</h4>
+              <a href="tel:+18682956807" class="text-warning text-decoration-none fw-bold fs-5">+1 (868) 295-6807</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card bg-white text-dark p-4 rounded-3 shadow">
+            <form id="quoteForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="clientName" class="form-label fw-semibold">Your Name</label>
+                  <input type="text" class="form-control" id="clientName" placeholder="Enter your name" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="clientPhone" class="form-label fw-semibold">Phone Number</label>
+                  <input type="tel" class="form-control" id="clientPhone" placeholder="+1 (868) ..." required />
+                </div>
+                <div class="col-12">
+                  <label for="serviceType" class="form-label fw-semibold">Service Needed</label>
+                  <select class="form-select" id="serviceType">
+                    <option value="Full House (Foundation to Finish)">Full House (Foundation to Finish)</option>
+                    <option value="Roofing">Roofing</option>
+                    <option value="Under Ceiling">Under Ceiling</option>
+                    <option value="Tiling">Tiling</option>
+                    <option value="Painting">Painting</option>
+                    <option value="Renovation / Other">Renovation / Other</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="projectDetails" class="form-label fw-semibold">Project Details & Location</label>
+                  <textarea class="form-control" id="projectDetails" rows="3" placeholder="Tell us about your project..." required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-amber w-100 py-2">
+                    <i class="bi bi-whatsapp me-2"></i>Send Inquiry via WhatsApp
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-light py-4 text-center">
+    <div class="container">
+      <p class="mb-1 fw-semibold">&copy; <span id="year"></span> Dayday's Construction Limited. All Rights Reserved.</p>
+      <small class="text-secondary">Point Fortin, Trinidad | Tel: +1 (868) 295-6807</small>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/18682956807" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- Latest Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS for Dynamic Year & WhatsApp Form Submission -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const phone = document.getElementById('clientPhone').value.trim();
+      const service = document.getElementById('serviceType').value;
+      const details = document.getElementById('projectDetails').value.trim();
+
+      const message = `Hello Dayday's Construction Limited,%0A%0A*New Quote Request*%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Service:* ${service}%0A*Details:* ${details}`;
+      window.open(`https://wa.me/18682956807?text=${message}`, '_blank');
+    });
+  </script>
+</body>
+</html>
